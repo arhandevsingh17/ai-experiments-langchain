@@ -1,0 +1,7 @@
+langchain
+google-generativeai
+python-dotenv
+huggingface_hub
+groq / chatgroq
+youtube-transcript-api
+openai
